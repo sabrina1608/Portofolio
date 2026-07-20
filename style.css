@@ -31,6 +31,7 @@ header{
     z-index: 100;
     background-color: var(--colour-background);
     transition: background-color 0.3s ease;
+    box-shadow: 0 1px 6px var(--colour-accent);
 }
 
 .navbar {
@@ -67,6 +68,7 @@ header{
     font-family: var(--font-primary);
     font-weight: 700;
     color: var(--colour-accent);
+    font-style: italic;
     font-size: 1rem;
 }
 
@@ -82,4 +84,113 @@ header{
 
 .theme-toggle:hover {
     background-color: var(--colour-accent);
+}
+
+.about {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 4rem;
+    min-height: calc(100vh - 60px);
+    padding: 2rem 4rem;
+}
+
+.about-card {
+    display: flex;
+    align-items: center;
+    gap: 3rem;
+    border: 1px solid var(--colour-accent);
+    border-radius: 8px;
+    padding: 3rem;
+    box-shadow: 0 0px 12px var(--colour-accent);
+}
+
+.about-image img{
+    width: 280px;
+    height: 280px;
+    border-radius: 50%;
+    object-fit: cover;
+    background-color: var(--colour-accent);
+}
+
+.about-description {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    max-width: 480px;
+    padding: 2rem;
+    border-radius: 8px;
+}
+
+.about-description h1{
+    font-size: 1.75rem;
+    font-weight: 700;
+}
+
+.about-description p{
+    font-size: 0.95rem;
+    line-height: 1.7;
+}
+
+.about-university {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    padding-top: 1rem;
+    border-top: 2px solid var(--colour-accent);
+}
+
+.about-university img{
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+}
+
+.about-university span{
+    font-weight: 700;
+    font-size: 1rem;
+}
+
+.about-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.social-links {
+    display: flex;
+    gap: 0.5rem;
+}
+
+.social-links a{
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid var(--colour-text);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.75rem;
+    transition: background-color 0.2s ease, color 0,.2s ease;
+}
+
+.social-links a:hover{
+    border-color: var(--colour-accent);
+    color: var(--colour-accent);
+}
+
+.cv-button {
+    padding: 0.4rem 1.25rem;
+    border-radius: 990px;
+    border: 1px solid var(--colour-accent);
+    color: var(--colour-accent);
+    font-family: var(--font-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    transition: background-color 0.2s ease, color 0,.2s ease;
+}
+
+.cv-button:hover{
+    background-color: var(--colour-accent);
+    color: #FFFFFF;
 }
