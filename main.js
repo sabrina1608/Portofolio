@@ -1,19 +1,12 @@
 const toggle = document.getElementById('themeToggle');
 const icon = document.querySelector('.theme-icon');
 const root = document.documentElement;
-const preferedTheme = localStorage.getItem('theme');
-
-//selected during previous usage of the website
-if(preferedTheme){
-    root.setAttribute('data-theme', preferedTheme);
-}
-else{
-    root.setAttribute('data-theme', 'light'); //default theme
-}
 
 //set icons based on the current selected theme
 //for now: using emojis as icon placeholders for the themes
-if(preferedTheme == 'dark'){
+const currentTheme = root.getAttribute('data-theme');
+
+if(currentTheme == 'dark'){
     icon.textContent = '🌙';
 } else{
     icon.textContent = '☀️';
@@ -33,3 +26,44 @@ toggle.addEventListener('click', () => {
         icon.textContent = '☀️';
     }
 });
+
+
+//filtering projects logic
+const filterButtons = document.querySelectorAll('.filter-btn');
+const projectCards = document.querySelectorAll('.project-card');
+
+//do only if there are filtering buttons on the page
+if(filterButtons.length > 0) {
+    filterButtons.forEach((button) => {
+
+        button.addEventListener('click', () => {
+            filterButtons.forEach((btn) => {
+                btn.classList.remove('active');
+            });
+
+            button.classList.add('active');
+
+            //save which filter (Individual/Group) was selected
+            const selected = button.getAttribute('data-filter');
+
+            //show only the projects from the selected category
+            projectCards.forEach((card) => {
+                const category = card.getAttribute('data-category');
+
+                if(category === selected){
+                    card.style.display = 'flex';
+                } else{
+                    card.style.display = 'none';
+                }
+
+                
+            });
+        });
+    });
+
+    //filter works on load too
+    const defaultFilter = document.querySelector('.filter-btn.active');
+    if(defaultFilter) {
+        defaultFilter.click();   
+    }
+};

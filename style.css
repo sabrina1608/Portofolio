@@ -44,6 +44,7 @@ header{
 .nav-links{
     display: flex;
     align-items: center;
+    padding-left: 10.5rem;
     gap: 1rem;
     list-style: none;
 }
@@ -193,6 +194,103 @@ header{
 }
 
 .cv-button:hover{
+    background-color: var(--colour-accent);
+    color: #FFFFFF;
+}
+
+.projects {
+    padding: 3rem 4rem;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 2rem;
+}
+
+.project-card {
+    display: flex;
+    align-items: center;
+    position: relative;
+    gap: 1.5rem;
+    border: 1px solid var(--colour-accent);
+    border-radius: 8px;
+    padding: 1.25rem;
+    box-shadow: 0 0 4px var(--colour-accent);
+    transition: box-shadow 0.2s ease;
+}
+
+.project-card:hover{
+    box-shadow: 0 0 16px var(--colour-accent);
+}
+
+.project-card img{
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 6px;
+    flex-shrink: 0;
+    background-color: var(--colour-accent);
+}
+
+.project-card-content {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.project-card-content h2{
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.project-card-content p{
+    font-size: 0.80rem;
+    line-height: 1.7;
+}
+
+.see-more {
+    position: absolute;
+    bottom: 1.25rem;
+    right: 1.25rem;
+    padding: 0.3rem 1rem;
+    border-radius: 990px;
+    border: 2px solid var(--colour-accent);
+    color: var(--colour-accent);
+    font-family: var(--font-primary);
+    font-size: 0.85rem;
+    font-weight: 700;
+    text-decoration: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.see-more:hover{
+    background-color: var(--colour-accent);
+    color: #FFFFFF;
+}
+
+.filter-buttons {
+    display: flex;
+    padding-right: 1.55rem;
+    gap: 1rem;
+    justify-content: center;
+    margin-bottom: 2rem;
+}
+
+.filter-btn {
+    padding: 0.4rem 1.25rem;
+    border-radius: 990px;
+    border: 2px solid var(--colour-accent);
+    background: none;
+    color: var(--colour-accent);
+    font-family: var(--font-primary);
+    font-size: 0.9rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.filter-btn.active, .filter-btn:hover{
     background-color: var(--colour-accent);
     color: #FFFFFF;
 }

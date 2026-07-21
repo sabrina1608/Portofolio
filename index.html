@@ -5,6 +5,14 @@
         <meta charset="UTF-8" />
         <meta name="viewpoint" content="width=device-width, intial-scale=1.0" />
         <title>About me</title>
+
+        <script>
+            const preferedTheme = localStorage.getItem('theme');
+            if(preferedTheme){
+                document.documentElement.setAttribute('data-theme', preferedTheme);
+            }
+        </script>
+
         <link rel="stylesheet" href="style.css" />
     </head>
 
