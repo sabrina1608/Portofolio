@@ -294,3 +294,8 @@ header{
     background-color: var(--colour-accent);
     color: #FFFFFF;
 }
+
+.filter-placeholder {
+    height: 2.05rem;
+    margin-bottom: 2rem;
+}
