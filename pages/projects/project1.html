@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="eng" data-theme="light">
+    
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewpoint" content="width=device-width, intial-scale=1.0" />
+        <title>Future projects</title>
+
+        <script>
+            const preferedTheme = localStorage.getItem('theme');
+            if(preferedTheme){
+                document.documentElement.setAttribute('data-theme', preferedTheme);
+            }
+        </script>
+
+        <link rel="stylesheet" href="../../style.css" />
+    </head>
+
+    <body>
+
+        <header>
+
+            <nav class="navbar">
+            
+                <button class="theme-toggle", id="themeToggle" aria-label="Toggle theme">
+                    <span class="theme-icon">☀️</span>
+                </button>
+
+                <ul class="nav-links">
+                    <li><a href="../../index.html">About me</a></li>
+                    <li><a href="../robotics.html">Robotics Projects</a></li>
+                    <li><a href="../future.html">Future Projects</a></li>
+                    <li><a href="../university.html" class="active">University Projects</a></li>
+                </ul>
+
+                <span class="nav-name">Sabrina Teodora Bran</span>
+
+            </nav>
+
+        </header>
+        
+        <main>
+
+            <section class="project-detail">
+
+                <div class="project-detail-description">
+                    <h1>Project Name</h1>
+                    <p>Project description here, just a few meaningful words.</p>
+                    
+                    <div class="project-media">
+                        <img src="../../assets/images/project1.jpeg" alt="Project Image"/>
+                    </div>
+
+                    <p>More details about the project, desicions, outcomes, more about the process.</p>
+
+                </div>
+
+                <aside class="project-panel">
+                
+                    <h3>Quick Facts</h3>
+
+                    <div class="panel-item">
+                        <span class="panel-label">Role</span>
+                        <span class="panel-value">Individual</span>
+                    </div>
+
+                    <div class="panel-item">
+                        <span class="panel-label">Timeline</span>
+                        <span class="panel-value">January 2025 - March 2025</span>
+                    </div>
+
+                    <div class="panel-item">
+                        <span class="panel-label">Tech Stack</span>
+                        <span class="panel-value">Assembly, Mars</span>
+                    </div>
+
+                    <div class="panel-item">
+                        <span class="panel-label">GitHub</span>
+                        <a href="#" class="panel-link">View Repository</a>
+                    </div>
+
+                </aside>
+
+            </section>
+        </main>
+
+        <script src="../../main.js"></script>
+    </body>
+
+</html>

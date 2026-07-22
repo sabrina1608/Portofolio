@@ -51,9 +51,9 @@ if(filterButtons.length > 0) {
                 const category = card.getAttribute('data-category');
 
                 if(category === selected){
-                    card.style.display = 'flex';
+                    card.classList.add('visible');
                 } else{
-                    card.style.display = 'none';
+                    card.classList.remove('visible');
                 }
 
                 
