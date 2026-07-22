@@ -6,6 +6,13 @@
         <meta name="viewpoint" content="width=device-width, intial-scale=1.0" />
         <title>Robotics</title>
 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
         <script>
             const preferedTheme = localStorage.getItem('theme');
             if(preferedTheme){
@@ -23,7 +30,7 @@
             <nav class="navbar">
             
                 <button class="theme-toggle", id="themeToggle" aria-label="Toggle theme">
-                    <span class="theme-icon">☀️</span>
+                    <i class="fa-solid fa-sun theme-icon"></i>
                 </button>
 
                 <ul class="nav-links">
@@ -58,7 +65,7 @@
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="group">
+                    <div class="project-card" data-category="individual">
                         <img src="../assets/images/project2.jpeg" alt="Project2"/>
                         <div class="project-card-content">
                             <h2>Project Name</h2>
@@ -76,12 +83,30 @@
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="group">
-                        <img src="../assets/images/project4.jpeg" alt="Project4"/>
+                    <div class="project-card" data-category="individual">
+                        <img src="../assets/images/project3.jpeg" alt="Project4"/>
                         <div class="project-card-content">
                             <h2>Project Name</h2>
                             <p>Short description of the this project</p>
                             <a href="#" class="see-more">See more</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="individual">
+                        <img src="../assets/images/project3.jpeg" alt="Project5"/>
+                        <div class="project-card-content">
+                            <h2>Project Name</h2>
+                            <p>Short description of the this project</p>
+                            <a href="#" class="see-more">See more</a>
+                        </div>
+                    </div>
+
+                    <div class="project-card" data-category="group">
+                        <img src="../assets/images/quadruple_robot.jpeg" alt="Project4"/>
+                        <div class="project-card-content">
+                            <h2>Quadruped Robot</h2>
+                            <p>The LUComp team is currently developing a quadruped robot. It will look like a dog and have basic functionalities such as moving and avoiding obstacles.</p>
+                            <a href="../pages/projects/quadruple_robot.html" class="see-more">See more</a>
                         </div>
                     </div>
 

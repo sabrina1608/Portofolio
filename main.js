@@ -7,9 +7,11 @@ const root = document.documentElement;
 const currentTheme = root.getAttribute('data-theme');
 
 if(currentTheme == 'dark'){
-    icon.textContent = '🌙';
+    icon.classList.remove('fa-sun');
+    icon.classList.add('fa-moon');
 } else{
-    icon.textContent = '☀️';
+    icon.classList.remove('fa-moon');
+    icon.classList.add('fa-sun');
 }
 
 //theme change logic
@@ -19,11 +21,13 @@ toggle.addEventListener('click', () => {
     if(current === 'light'){
         root.setAttribute('data-theme', 'dark');
         localStorage.setItem('theme', 'dark');
-        icon.textContent = '🌙';
+        icon.classList.remove('fa-sun');
+        icon.classList.add('fa-moon');
     }else {
         root.setAttribute('data-theme', 'light');
         localStorage.setItem('theme', 'light');
-        icon.textContent = '☀️';
+        icon.classList.remove('fa-moon');
+        icon.classList.add('fa-sun');
     }
 });
 

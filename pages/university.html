@@ -6,6 +6,13 @@
         <meta name="viewpoint" content="width=device-width, intial-scale=1.0" />
         <title>University projects</title>
 
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;700&family=Inter:wght@400;700&display=swap" rel="stylesheet">
+
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+
         <script>
             const preferedTheme = localStorage.getItem('theme');
             if(preferedTheme){
@@ -23,7 +30,7 @@
             <nav class="navbar">
             
                 <button class="theme-toggle", id="themeToggle" aria-label="Toggle theme">
-                    <span class="theme-icon">☀️</span>
+                    <i class="fa-solid fa-sun theme-icon"></i>
                 </button>
 
                 <ul class="nav-links">
@@ -52,13 +59,13 @@
                     <div class="project-card" data-category="individual">
                         <img src="../assets/images/project1.jpeg" alt="Project1"/>
                         <div class="project-card-content">
-                            <h2>Project Name</h2>
-                            <p>Short description of the this project</p>
-                            <a href="projects/project1.html" class="see-more">See more</a>
+                            <h2>Snake Game Assembly</h2>
+                            <p>In this project a snake game was developed using assembly.</p>
+                            <a href="projects/snake_assembly.html" class="see-more">See more</a>
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="group">
+                    <div class="project-card" data-category="individual">
                         <img src="../assets/images/project2.jpeg" alt="Project2"/>
                         <div class="project-card-content">
                             <h2>Project Name</h2>
@@ -67,7 +74,7 @@
                         </div>
                     </div>
 
-                    <div class="project-card" data-category="individual">
+                    <div class="project-card" data-category="group">
                         <img src="../assets/images/project3.jpeg" alt="Project3"/>
                         <div class="project-card-content">
                             <h2>Project Name</h2>
